@@ -1,6 +1,6 @@
 ### Welcome to the NEUDataScience wiki!  
   
   
-[FAQ](https://google.com)
+[FAQ](https://github.com/chaityacshah/NEUDataScience/wiki/FAQ)
 
 
