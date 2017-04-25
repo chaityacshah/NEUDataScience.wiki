@@ -1,9 +1,8 @@
-### Welcome to the NEUDataScience wiki!  
+# Welcome to the NEUDataScience wiki!  
 
   
-[FAQ](https://github.com/chaityacshah/NEUDataScience/wiki/FAQ)  
-New Student [Page](http://www.ccis.northeastern.edu/current-students/masters-and-certificate/new-students/)
-***
+### [FAQ](https://github.com/chaityacshah/NEUDataScience/wiki/FAQ)  
+### New Student [Page](http://www.ccis.northeastern.edu/current-students/masters-and-certificate/new-students/)
 
 ## Top Hits:
 Placement Exam [Resources](https://drive.google.com/drive/folders/0BwXHU1-ofxE4c0FYMFF2VDZlS1E?usp=sharing)  
@@ -15,5 +14,5 @@ Course [Catalog](https://wl11gp.neu.edu/udcprod8/bwckctlg.p_disp_dyn_ctlg#_ga=1.
 
 ## Connect with other DS Students:
 
-# WhatsApp Groups:
+### WhatsApp Groups:
 NEU DS [Admits](https://chat.whatsapp.com/IpJP8c8faT5LitGWEeU41o)
