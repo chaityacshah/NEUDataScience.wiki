@@ -1,6 +1,6 @@
 ### Frequently Asked Questions
 ***
-These questions have been answered by a student currently (accepted in Spring 2016) studying there.
+These questions have been answered by a student currently (accepted in Spring 2017) studying there.
 
 * **Can you tell me about placement exams?**  
 Please go through the syllabus thoroughly. They'll send you some material after paying the enrollment fee but that's not enough. Prepare from online lectures etc. The exam can be difficult for many students. Khan Academy videos are good and sufficient. They cover basic linear algebra, probability, etc.  
